@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velour Creamery – Artisan Ice Cream Parlour</title>
+  <meta name="description" content="Velour Creamery – Where every scoop is a masterpiece. Premium artisan ice cream crafted with passion, love, and the finest ingredients." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-icon">🍦</span>
+        <span class="logo-text">Velour<span class="logo-accent">Creamery</span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#specials" class="nav-link">Specials</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta" id="navCta">Reserve a Table</a>
+      <button class="nav-cart-btn" id="openCartBtn" aria-label="Open cart">
+        <span class="cart-icon">👜</span>
+        <span class="cart-badge" id="cartBadgeCount">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-orb orb1"></div>
+      <div class="hero-orb orb2"></div>
+      <div class="hero-orb orb3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span>✦ Est. 2010 · Artisan Creamery ✦</span>
+      </div>
+      <h1 class="hero-title">
+        Every Scoop<br/>
+        <em>A Masterpiece</em>
+      </h1>
+      <p class="hero-subtitle">
+        Handcrafted with love using the world's finest ingredients.<br/>
+        Experience ice cream elevated to an art form.
+      </p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary" id="heroExploreBtn">Explore Menu</a>
+        <a href="#about" class="btn btn-ghost" id="heroStoryBtn">Our Story</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">50+</span>
+          <span class="stat-label">Flavours</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">15</span>
+          <span class="stat-label">Years of Joy</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">100K+</span>
+          <span class="stat-label">Happy Guests</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-image-glow"></div>
+      <img src="hero.png" alt="Premium artisan ice cream" class="hero-img" id="heroImg" />
+      <div class="hero-floating-card card1">
+        <span class="card-emoji">⭐</span>
+        <div>
+          <p class="card-title">5-Star Rated</p>
+          <p class="card-sub">By 10,000+ guests</p>
+        </div>
+      </div>
+      <div class="hero-floating-card card2">
+        <span class="card-emoji">🏆</span>
+        <div>
+          <p class="card-title">Award Winning</p>
+          <p class="card-sub">Best Creamery 2024</p>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow">↓</div>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>🍓 Strawberry Bliss &nbsp;✦&nbsp;</span>
+      <span>🍫 Dark Chocolate Velvet &nbsp;✦&nbsp;</span>
+      <span>🥭 Alphonso Mango Sorbet &nbsp;✦&nbsp;</span>
+      <span>🍵 Matcha Dream &nbsp;✦&nbsp;</span>
+      <span>🫐 Wild Blueberry &nbsp;✦&nbsp;</span>
+      <span>🍋 Lemon Zest &nbsp;✦&nbsp;</span>
+      <span>🥜 Peanut Butter Swirl &nbsp;✦&nbsp;</span>
+      <span>🌹 Rose & Cardamom &nbsp;✦&nbsp;</span>
+      <span>🍓 Strawberry Bliss &nbsp;✦&nbsp;</span>
+      <span>🍫 Dark Chocolate Velvet &nbsp;✦&nbsp;</span>
+      <span>🥭 Alphonso Mango Sorbet &nbsp;✦&nbsp;</span>
+      <span>🍵 Matcha Dream &nbsp;✦&nbsp;</span>
+      <span>🫐 Wild Blueberry &nbsp;✦&nbsp;</span>
+      <span>🍋 Lemon Zest &nbsp;✦&nbsp;</span>
+      <span>🥜 Peanut Butter Swirl &nbsp;✦&nbsp;</span>
+      <span>🌹 Rose & Cardamom &nbsp;✦&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap reveal">
+          <img src="flavors.png" alt="Our artisan flavors" class="about-img" />
+          <div class="about-badge-float">
+            <p class="badge-year">2010</p>
+            <p class="badge-label">Since</p>
+          </div>
+        </div>
+        <div class="about-content reveal">
+          <p class="section-tag">Our Story</p>
+          <h2 class="section-title">Born From a Love<br/>of Pure Flavour</h2>
+          <p class="about-text">
+            Velour Creamery was born in a small kitchen in 2010, where our founders
+            dreamed of creating ice cream that told a story. Using only locally sourced
+            fruits, organic dairy, and handpicked spices, we craft each batch in small
+            quantities to ensure the highest quality.
+          </p>
+          <p class="about-text">
+            Today, we're proud to bring that same artisanal dedication to every guest
+            who walks through our doors — offering not just ice cream, but an experience
+            of pure, unadulterated joy.
+          </p>
+          <div class="about-features">
+            <div class="feature-pill">🌿 100% Natural</div>
+            <div class="feature-pill">🥛 Organic Dairy</div>
+            <div class="feature-pill">🌱 Vegan Options</div>
+            <div class="feature-pill">🚫 No Preservatives</div>
+          </div>
+          <a href="#menu" class="btn btn-primary" id="aboutMenuBtn">View Our Menu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Our Menu</p>
+        <h2 class="section-title">Flavours That<br/>Steal Hearts</h2>
+        <p class="section-desc">Each flavour is a journey — crafted with premium ingredients and inspired by cultures from around the world.</p>
+      </div>
+
+      <div class="menu-tabs reveal">
+        <button class="tab-btn active" data-tab="scoops" id="tabScoops">🍨 Scoops</button>
+        <button class="tab-btn" data-tab="sundaes" id="tabSundaes">🍧 Sundaes</button>
+        <button class="tab-btn" data-tab="sorbets" id="tabSorbets">🍋 Sorbets</button>
+        <button class="tab-btn" data-tab="shakes" id="tabShakes">🥤 Shakes</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <!-- Filled by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SPECIALS ===== -->
+  <section class="specials" id="specials">
+    <div class="specials-bg">
+      <div class="specials-orb s-orb1"></div>
+      <div class="specials-orb s-orb2"></div>
+    </div>
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag" style="color:#f9a8d4;">Chef's Specials</p>
+        <h2 class="section-title" style="color:#fff;">This Season's<br/>Signature Creations</h2>
+      </div>
+      <div class="specials-grid">
+        <div class="special-card reveal" id="specialCard1">
+          <div class="special-emoji">🌹</div>
+          <h3 class="special-name">Rose Petal & Pistachio</h3>
+          <p class="special-desc">Delicate rose water ice cream swirled with crushed pistachios and edible rose petals. A dessert poetry.</p>
+          <div class="special-footer">
+            <span class="special-price">₹320</span>
+            <button class="btn-order" id="orderBtn1">Order Now</button>
+          </div>
+        </div>
+        <div class="special-card featured reveal" id="specialCard2">
+          <div class="special-tag">⭐ Chef's Pick</div>
+          <div class="special-emoji">🍫</div>
+          <h3 class="special-name">Black Truffle Chocolate</h3>
+          <p class="special-desc">Belgian dark chocolate gelato infused with rare black truffle shavings. Pure indulgence in every bite.</p>
+          <div class="special-footer">
+            <span class="special-price">₹580</span>
+            <button class="btn-order" id="orderBtn2">Order Now</button>
+          </div>
+        </div>
+        <div class="special-card reveal" id="specialCard3">
+          <div class="special-emoji">🥭</div>
+          <h3 class="special-name">Saffron Alphonso Royale</h3>
+          <p class="special-desc">Premium Alphonso mango sorbet kissed with Kashmiri saffron strands and a hint of cardamom.</p>
+          <div class="special-footer">
+            <span class="special-price">₹420</span>
+            <button class="btn-order" id="orderBtn3">Order Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Gallery</p>
+        <h2 class="section-title">A Feast<br/>for the Eyes</h2>
+      </div>
+      <div class="gallery-grid reveal">
+        <div class="gal-item gal-large" id="gal1">
+          <img src="hero.png" alt="Artisan ice cream scoops" />
+          <div class="gal-overlay"><span>Premium Scoops</span></div>
+        </div>
+        <div class="gal-item" id="gal2">
+          <img src="sundae.png" alt="Luxury sundae" />
+          <div class="gal-overlay"><span>Signature Sundaes</span></div>
+        </div>
+        <div class="gal-item" id="gal3">
+          <img src="flavors.png" alt="Flavor collection" />
+          <div class="gal-overlay"><span>Flavour Collection</span></div>
+        </div>
+        <div class="gal-item" id="gal4">
+          <img src="sundae.png" alt="Dessert art" />
+          <div class="gal-overlay"><span>Dessert Art</span></div>
+        </div>
+        <div class="gal-item" id="gal5">
+          <img src="flavors.png" alt="Fresh ingredients" />
+          <div class="gal-overlay"><span>Fresh Ingredients</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Testimonials</p>
+        <h2 class="section-title">What Our Guests Say</h2>
+      </div>
+      <div class="testi-carousel reveal" id="testiCarousel">
+        <div class="testi-track" id="testiTrack">
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Absolutely divine! The Black Truffle Chocolate is unlike anything I've ever tasted. Velour Creamery truly elevates ice cream to an art form."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">P</div>
+              <div>
+                <p class="testi-name">Priya Sharma</p>
+                <p class="testi-loc">Mumbai</p>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"The most beautiful and delicious ice cream I've ever had. The Rose & Pistachio is a work of art. I drive 40km just for this place!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar">R</div>
+              <div>
+                <p class="testi-name">Rahul Mehta</p>
+                <p class="testi-loc">Pune</p>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Stunning ambiance, impeccable service, and the most heavenly scoops. Velour Creamery is the definition of luxury dessert experience."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">A</div>
+              <div>
+                <p class="testi-name">Aisha Khan</p>
+                <p class="testi-loc">Bangalore</p>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Every birthday and celebration, we choose Velour. The staff remembers our preferences and the flavors never disappoint. Simply magical."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">S</div>
+              <div>
+                <p class="testi-name">Sneha Patel</p>
+                <p class="testi-loc">Delhi</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-dots" id="testiDots">
+        <button class="dot active" data-idx="0" id="dot0"></button>
+        <button class="dot" data-idx="1" id="dot1"></button>
+        <button class="dot" data-idx="2" id="dot2"></button>
+        <button class="dot" data-idx="3" id="dot3"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p class="section-tag">Visit Us</p>
+          <h2 class="section-title">Come In For<br/>A Sweet Escape</h2>
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <div>
+                <p class="contact-label">Location</p>
+                <p class="contact-value">42 Dessert Lane, Bandra West,<br/>Mumbai, Maharashtra 400050</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">🕐</span>
+              <div>
+                <p class="contact-label">Hours</p>
+                <p class="contact-value">Mon – Thu: 11 AM – 10 PM<br/>Fri – Sun: 10 AM – 11:30 PM</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📞</span>
+              <div>
+                <p class="contact-label">Phone</p>
+                <p class="contact-value">+91 98765 43210</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📧</span>
+              <div>
+                <p class="contact-label">Email</p>
+                <p class="contact-value">hello@velourcreamery.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm">
+            <h3 class="form-title">Reserve Your Table</h3>
+            <div class="form-group">
+              <input type="text" placeholder="Your Name" class="form-input" id="formName" required />
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="Email Address" class="form-input" id="formEmail" required />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <input type="date" class="form-input" id="formDate" required />
+              </div>
+              <div class="form-group">
+                <select class="form-input form-select" id="formGuests" required>
+                  <option value="" disabled selected>Guests</option>
+                  <option>1 Guest</option>
+                  <option>2 Guests</option>
+                  <option>3-4 Guests</option>
+                  <option>5-6 Guests</option>
+                  <option>7+ Guests</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <textarea placeholder="Special requests or occasion..." class="form-input form-textarea" id="formMessage"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitReserveBtn">Confirm Reservation</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo footer-logo">
+            <span class="logo-icon">🍦</span>
+            <span class="logo-text">Velour<span class="logo-accent">Creamery</span></span>
+          </div>
+          <p class="footer-tagline">Where every scoop is a masterpiece.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" id="socialInsta" aria-label="Instagram">📸</a>
+            <a href="#" class="social-link" id="socialFb" aria-label="Facebook">👍</a>
+            <a href="#" class="social-link" id="socialTw" aria-label="Twitter">🐦</a>
+            <a href="#" class="social-link" id="socialYt" aria-label="YouTube">▶️</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#specials">Specials</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Flavours</h4>
+          <ul>
+            <li><a href="#">Classic Scoops</a></li>
+            <li><a href="#">Premium Sundaes</a></li>
+            <li><a href="#">Sorbets</a></li>
+            <li><a href="#">Gelatos</a></li>
+            <li><a href="#">Seasonal</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Franchise</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Velour Creamery. All rights reserved. Crafted with ❤️ and lots of ice cream.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Success Toast -->
+  <div class="toast" id="toast">
+    <span class="toast-icon">🎉</span>
+    <span>Reservation confirmed! We'll see you soon.</span>
+  </div>
+
+  <!-- ===== FLOATING CART BUTTON ===== -->
+  <button class="floating-cart" id="floatingCartBtn">
+    <span class="floating-cart-icon">👜</span>
+    <span class="floating-cart-badge" id="floatingCartBadgeCount">0</span>
+  </button>
+
+  <!-- ===== CART DRAWER ===== -->
+  <div class="cart-drawer-overlay" id="cartOverlay"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Your Sweet Bag (<span id="cartCountHeader">0</span>)</h3>
+      <button class="cart-close" id="closeCartBtn">✕</button>
+    </div>
+    <div class="cart-body" id="cartItemsContainer">
+      <!-- Empty Cart View / Cart Items -->
+    </div>
+    <div class="cart-footer">
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <span id="cartSubtotal">₹0</span>
+      </div>
+      <div class="cart-summary-row">
+        <span>Packaging & Delivery</span>
+        <span id="cartDeliveryFee">₹0</span>
+      </div>
+      <div class="cart-summary-row total">
+        <span>Grand Total</span>
+        <span id="cartGrandTotal">₹0</span>
+      </div>
+      <button class="btn btn-primary btn-full" id="checkoutBtn" disabled>Proceed to Checkout</button>
+    </div>
+  </div>
+
+  <!-- ===== CHECKOUT MODAL ===== -->
+  <div class="checkout-modal-overlay" id="checkoutModalOverlay">
+    <div class="checkout-modal" id="checkoutModal">
+      <button class="checkout-close" id="closeCheckoutBtn">✕</button>
+      
+      <!-- Steps Progress Indicator -->
+      <div class="checkout-progress">
+        <div class="progress-step active" id="pStep1">1. Details</div>
+        <div class="progress-line" id="pLine1"></div>
+        <div class="progress-step" id="pStep2">2. Payment</div>
+        <div class="progress-line" id="pLine2"></div>
+        <div class="progress-step" id="pStep3">3. Tracking</div>
+      </div>
+
+      <!-- STEP 1: Details Screen -->
+      <div class="checkout-step-content active" id="stepContentDetails">
+        <h3 class="checkout-title">Delivery & Contact Info</h3>
+        <form id="detailsForm">
+          <div class="form-group">
+            <input type="text" placeholder="Full Name" class="form-input" id="orderName" required />
+          </div>
+          <div class="form-group">
+            <input type="tel" placeholder="Mobile Number" class="form-input" id="orderPhone" required pattern="[0-9]{10}" title="Please enter a valid 10-digit mobile number" />
+          </div>
+          <div class="form-group-toggle">
+            <label>Order Type:</label>
+            <div class="toggle-buttons">
+              <button type="button" class="toggle-btn active" id="typeDelivery">Delivery</button>
+               <button type="button" class="toggle-btn" id="typePickup">Self Pickup</button>
+            </div>
+          </div>
+          <div class="form-group" id="deliveryAddressGroup">
+            <textarea placeholder="Complete Delivery Address" class="form-input form-textarea" id="orderAddress" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" style="margin-top: 10px;">Continue to Payment</button>
+        </form>
+      </div>
+
+      <!-- STEP 2: Payment Screen -->
+      <div class="checkout-step-content" id="stepContentPayment">
+        <h3 class="checkout-title">Select Payment Method</h3>
+        
+        <div class="payment-tabs">
+          <button class="pay-tab active" data-method="card" id="payTabCard">💳 Card</button>
+          <button class="pay-tab" data-method="upi" id="payTabUpi">📱 UPI QR</button>
+          <button class="pay-tab" data-method="cod" id="payTabCod">💵 Cash</button>
+        </div>
+
+        <div class="payment-views">
+          <!-- Card view -->
+          <div class="payment-view active" id="viewCard">
+            <!-- Interactive 3D Card -->
+            <div class="credit-card-container">
+              <div class="credit-card" id="creditCard">
+                <div class="card-face card-front">
+                  <div class="card-chip"></div>
+                  <div class="card-network">Visa</div>
+                  <div class="card-number-display" id="cardNumDisp">•••• •••• •••• ••••</div>
+                  <div class="card-holder-row">
+                    <div>
+                      <span class="card-label">CARDHOLDER</span>
+                      <div class="card-name-display" id="cardNameDisp">YOUR NAME</div>
+                    </div>
+                    <div>
+                      <span class="card-label">EXPIRES</span>
+                      <div class="card-expiry-display" id="cardExpiryDisp">MM/YY</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-face card-back">
+                  <div class="card-magnetic-strip"></div>
+                  <div class="card-signature-strip">
+                    <span class="card-label" style="color: #000; font-size: 0.6rem; position: absolute; right: 10px; top: 2px;">CVV</span>
+                    <div class="card-cvv-display" id="cardCvvDisp">•••</div>
+                  </div>
+                  <p class="card-back-text">Premium Velour Creamery Member Card</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card form -->
+            <form id="cardForm">
+              <div class="form-group">
+                <input type="text" placeholder="Cardholder Name" class="form-input" id="inputCardName" required />
+              </div>
+              <div class="form-group">
+                <input type="text" placeholder="Card Number" class="form-input" id="inputCardNumber" required maxlength="19" />
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <input type="text" placeholder="MM/YY" class="form-input" id="inputCardExpiry" required maxlength="5" />
+                </div>
+                <div class="form-group">
+                  <input type="password" placeholder="CVV" class="form-input" id="inputCardCvv" required maxlength="3" />
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full" id="payWithCardBtn">Pay <span id="cardPayAmount">₹0</span></button>
+            </form>
+          </div>
+
+          <!-- UPI view -->
+          <div class="payment-view" id="viewUpi">
+            <div class="upi-content">
+              <p class="upi-info">Scan this secure QR code using any UPI App (GPay, PhonePe, Paytm)</p>
+              <div class="upi-qr-wrapper">
+                <div class="upi-qr-scanner-line"></div>
+                <!-- Custom styled QR code placeholder with premium aesthetics -->
+                <div class="upi-qr-box">
+                  <div class="qr-corner top-left"></div>
+                  <div class="qr-corner top-right"></div>
+                  <div class="qr-corner bottom-left"></div>
+                  <div class="qr-corner bottom-right"></div>
+                  <div class="qr-core">
+                    <!-- A beautiful decorative ice cream cone QR code grid representation -->
+                    <div class="qr-logo">🍦</div>
+                    <span class="qr-sub">Scan to Pay</span>
+                  </div>
+                </div>
+              </div>
+              <p class="upi-timer">Session expires in: <span id="upiTimer">02:00</span></p>
+              <button type="button" class="btn btn-primary btn-full" id="simulateUpiSuccessBtn">Simulate Successful Scan</button>
+            </div>
+          </div>
+
+          <!-- Cash view -->
+          <div class="payment-view" id="viewCod">
+            <div class="cod-content">
+              <div class="cod-icon">💵</div>
+              <p class="cod-title" id="codTitleText">Cash on Delivery</p>
+              <p class="cod-desc" id="codDescText">Pay with cash when your delicious ice cream is delivered directly to your doorstep.</p>
+              <button type="button" class="btn btn-primary btn-full" id="placeCodOrderBtn">Place Order</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 2.5: Payment Processing Animation -->
+      <div class="checkout-step-content" id="stepContentProcessing">
+        <div class="processing-content">
+          <div class="ice-cream-loader">
+             <div class="loader-cone"></div>
+             <div class="loader-scoop scoop-strawberry"></div>
+             <div class="loader-scoop scoop-chocolate"></div>
+             <div class="loader-cherry"></div>
+          </div>
+          <h3 class="processing-title" id="processingText">Securing your payment...</h3>
+          <p class="processing-subtitle">Please do not refresh or close this tab.</p>
+        </div>
+      </div>
+
+      <!-- STEP 3: Tracking / Success Screen -->
+      <div class="checkout-step-content" id="stepContentTracking">
+        <div class="success-header">
+          <div class="success-checkmark">✓</div>
+          <h3 class="success-title">Order Confirmed!</h3>
+          <p class="success-order-id">Order ID: <span id="dispOrderId">#VL-8974</span></p>
+        </div>
+
+        <div class="order-tracker-card">
+          <h4>Live Tracking</h4>
+          <div class="tracker-timeline">
+            <div class="tracker-step completed" id="trackStep1">
+              <span class="tracker-icon">📝</span>
+              <span class="tracker-label">Placed</span>
+            </div>
+            <div class="tracker-step" id="trackStep2">
+              <span class="tracker-icon">👨‍🍳</span>
+              <span class="tracker-label">Kitchen</span>
+            </div>
+            <div class="tracker-step" id="trackStep3">
+              <span class="tracker-icon">🛵</span>
+              <span class="tracker-label">On Way</span>
+            </div>
+            <div class="tracker-step" id="trackStep4">
+              <span class="tracker-icon">🍦</span>
+              <span class="tracker-label">Arrived</span>
+            </div>
+          </div>
+          <div class="tracker-progress-bar">
+            <div class="tracker-progress-fill" id="trackerFill"></div>
+          </div>
+          <p class="tracker-status-text" id="trackerStatusText">Our chefs are preparing your artisan ice cream batches!</p>
+        </div>
+
+        <div class="receipt-summary">
+          <h4>Order Receipt</h4>
+          <div id="receiptItemsList" class="receipt-items">
+            <!-- Filled dynamically -->
+          </div>
+          <div class="receipt-total-row">
+            <span>Paid via <span id="receiptPaymentMethod">Visa Card</span></span>
+            <span id="receiptGrandTotal" class="receipt-price">₹0</span>
+          </div>
+        </div>
+
+        <button type="button" class="btn btn-ghost btn-full" id="closeTrackerBtn" style="margin-top: 15px;">Close & Back to Parlour</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
